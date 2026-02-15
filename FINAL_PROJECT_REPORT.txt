@@ -1,0 +1,426 @@
+================================================================================
+                                FINAL YEAR PROJECT REPORT
+================================================================================
+
+                                      ON
+
+                          EVENT HORIZON MANAGEMENT SYSTEM
+
+================================================================================
+
+                                 SUBMITTED BY
+
+                                 NAME: USER
+                        ROLL NO: [ENTER YOUR ROLL NO]
+
+================================================================================
+
+                         IN PARTIAL FULFILLMENT OF THE
+                         REQUIREMENTS FOR THE DEGREE OF
+
+                          BACHELOR OF TECHNOLOGY
+                                    IN
+                          COMPUTER SCIENCE ENGINEERING
+
+================================================================================
+
+                           DEPARTMENT OF COMPUTER SCIENCE
+                           [ENTER YOUR COLLEGE NAME HERE]
+                           [ENTER COLLEGE ADDRESS HERE]
+                                  2026-2027
+
+================================================================================
+
+
+================================================================================
+                                   CERTIFICATE
+================================================================================
+
+This is to certify that the project report entitled "EVENT HORIZON MANAGEMENT SYSTEM"
+submitted by USER (Roll No: [Number]) to the Department of Computer Science, 
+[College Name], in partial fulfillment of the requirements for the award of the 
+degree of Bachelor of Technology in Computer Science Engineering, is a bonafide 
+record of the work carried out by him/her under my supervision and guidance.
+
+
+.................................                .................................
+Project Guide                                    Head of Department
+
+
+.................................
+External Examiner
+
+Date: ...........................
+
+
+================================================================================
+                                 ACKNOWLEDGEMENT
+================================================================================
+
+I would like to express my deep sense of gratitude to my project guide, [Guide Name],
+for their valuable guidance and constant encouragement throughout the course of this
+project.
+
+I am also thankful to the Head of the Department, [HOD Name], for providing the
+necessary facilities and support.
+
+I would like to thank my parents and friends for their support and motivation.
+
+Name: User
+Date: [Date]
+
+
+================================================================================
+                                     ABSTRACT
+================================================================================
+
+The Event Horizon Management System is a modern, web-based application designed to 
+revolutionize the way events are planned, discovered, and booked. In the current 
+digital age, the event industry often suffers from fragmentation, with users 
+having to navigate multiple platforms for different services such as venue booking, 
+catering, and ticketing. 
+
+This project aims to solve this problem by providing a centralized, user-friendly 
+platform that bridges the gap between event organizers and attendees. Built using 
+cutting-edge web technologies including React.js for the frontend, Vite for build 
+optimization, and Tailwind CSS for responsive styling, the system offers a premium 
+user experience.
+
+Key features of the system include:
+1.  Advanced Event Discovery: Real-time search and filtering capabilities allowing 
+    users to find events based on category, budget, location, and date.
+2.  Secure Booking System: A streamlined process for selecting events, managing 
+    bookings, and generating digital tickets.
+3.  Interactive User Dashboard: A personalized space for users to track their 
+    booking history and manage their profiles.
+4.  Admin Capabilities: Tools for managing event listings and viewing platform 
+    analytics.
+5.  Responsive Design: A fully mobile-optimized interface ensuring accessibility 
+    across all devices.
+
+The system addresses the critical need for efficiency and transparency in event 
+management, offering a scalable solution that can adapt to the growing demands of 
+the industry.
+
+
+================================================================================
+                                TABLE OF CONTENTS
+================================================================================
+
+1. INTRODUCTION ........................................................... 1
+   1.1 Overview
+   1.2 Problem Statement
+   1.3 Objectives
+   1.4 Scope of the Project
+
+2. SYSTEM ANALYSIS ........................................................ 4
+   2.1 Existing System
+   2.2 Limitations of Existing System
+   2.3 Proposed System
+   2.4 Feasibility Study
+
+3. SYSTEM REQUIREMENTS .................................................... 7
+   3.1 Hardware Requirements
+   3.2 Software Requirements
+   3.3 Technology Stack (React, Vite, Tailwind)
+
+4. SYSTEM DESIGN .......................................................... 10
+   4.1 System Architecture
+   4.2 Data Flow Diagrams
+   4.3 Module Description
+
+5. DETAILED MODULE EXPLANATION ............................................ 15
+   5.1 Authentication Module
+   5.2 Home & Landing Page Module
+   5.3 Event Discovery & Filtering Module
+   5.4 Booking & Transaction Module
+   5.5 Dashboard Module
+   5.6 Contact & Support Module
+
+6. IMPLEMENTATION DETAILS ................................................. 25
+   6.1 Folder Structure
+   6.2 Key Algorithms & Logic
+   6.3 UI/UX Implementation
+
+7. TESTING ................................................................ 30
+   7.1 Unit Testing
+   7.2 Integration Testing
+   7.3 System Testing
+
+8. SCREENSHOTS & RESULTS .................................................. 33
+
+9. CONCLUSION & FUTURE SCOPE .............................................. 36
+
+10. APPENDIX: VIVA QUESTIONS & ANSWERS .................................... 38
+
+11. REFERENCES ............................................................ 42
+
+
+================================================================================
+                               1. INTRODUCTION
+================================================================================
+
+1.1 Overview
+The "Event Horizon Management System" is a comprehensive web portal that facilitates 
+the management of various events such as weddings, corporate meetings, parties, 
+and concerts. It serves as a unified platform where users can browse events, view 
+detailed itineraries, and book tickets instantly. The project focuses on delivering 
+a high-quality user interface (UI) and user experience (UX) to ensure engagement 
+and ease of use.
+
+1.2 Problem Statement
+Traditional event management processes are often manual, time-consuming, and prone 
+to errors. Organizers struggle with marketing their events to the right audience, 
+while attendees find it difficult to discover events that match their interests and 
+schedule. Existing solutions are often clunky, not mobile-friendly, or lack essential 
+features like real-time filtering and instant booking confirmation.
+
+1.3 Objectives
+- To develop a responsive web application for event management.
+- To implement a secure authentication system for users and admins.
+- To provide advanced searching and filtering options for event discovery.
+- To create a seamless booking flow with instant feedback.
+- To offer a dashboard for users to manage, cancel, and reschedule their bookings.
+
+1.4 Scope of the Project
+The scope includes the frontend development of the application using React.js. It 
+covers the entire user journey from landing on the home page, searching for events, 
+viewing details, and completing a booking. Future scope involves backend integration 
+(Node.js/Database) and payment gateway integration.
+
+
+================================================================================
+                               2. SYSTEM ANALYSIS
+================================================================================
+
+2.1 Existing System
+Currently, many event management tasks are handled via spreadsheets, phone calls, 
+or disjointed websites. Some platforms exist but often suffer from:
+- Poor User Interface
+- Lack of mobile responsiveness
+- Slow loading times
+- Limited filtering options
+
+2.2 Proposed System
+The proposed "Event Horizon" system automates these processes. It introduces:
+- A Single Page Application (SPA) architecture for fast navigation.
+- Component-based development for maintainability.
+- Aesthetic design using Tailwind CSS.
+- Real-time interaction without page reloads.
+
+2.3 Feasibility Study
+- Technical Feasibility: The technologies (React, Vite) are open-source and widely supported.
+- Operational Feasibility: The system is intuitive, requiring no special training for users.
+- Economic Feasibility: Being a web app, development and deployment costs are low compared to native apps.
+
+
+================================================================================
+                            3. SYSTEM REQUIREMENTS
+================================================================================
+
+3.1 Hardware Requirements
+- Processor: Intel Core i3 or higher
+- RAM: 4GB minimum (8GB recommended)
+- Storage: 100MB for application files
+- Network: Stable Internet connection
+
+3.2 Software Requirements
+- OS: Windows 10/11, macOS, or Linux
+- Web Browser: Chrome, Firefox, Edge
+- Code Editor: VS Code
+- Node.js Runtime Environment
+
+3.3 Technology Stack
+- Frontend Library: React.js (v18)
+- Build Tool: Vite (for fast HMR and building)
+- CSS Framework: Tailwind CSS (Utility-first)
+- Animation: Framer Motion, AOS
+- Icons: React Icons
+
+
+================================================================================
+                           5. DETAILED MODULE EXPLANATION
+================================================================================
+
+This section provides an in-depth explanation of the core modules developed in the 
+Event Horizon Management System.
+
+--------------------------------------------------------------------------------
+5.1 Authentication Module
+--------------------------------------------------------------------------------
+The Authentication Module is the gateway to the personalized features of the application. 
+It ensures that only registered users can book events and access the dashboard.
+
+- Logic: The system uses a mock authentication flow utilizing React Context API (`AuthContext.jsx`).
+  When a user logs in, their credentials (email/password) are validated against a mock database.
+  Upon success, a JWT-like token (conceptually) or user object is stored in the browser's 
+  LocalStorage to persist the session across page reloads.
+- Components:
+  - `Login Form`: Captures email and password. Includes validation for empty fields.
+  - `Registration Form`: Captures Name, Email, Password, and Confirm Password.
+  - `ProtectedRoute`: A wrapper component that checks if a user is authenticated before 
+    rendering sensitive routes like `/booking` or `/dashboard`. If not, it redirects to Login.
+
+--------------------------------------------------------------------------------
+5.2 Home & Landing Page Module
+--------------------------------------------------------------------------------
+The Home Page is the first point of contact for the user. It is designed to be visually 
+stunning and informative to convert visitors into users.
+
+- Hero Section: Features a dynamic, automated image slider that cycles through high-quality 
+  event imagery every 2 seconds. Implements smooth cross-fade transitions and a backdrop 
+  overlay to ensure text readability. Includes a clear Value Proposition and Call-to-Action 
+  (CTA) buttons.
+- Stats Section: Uses `react-countup` to display animated statistics (e.g., "100+ Events Hosted"), 
+  building trust with the user.
+- Premium Services: Displays service categories (Wedding, Corporate) with a filtering mechanism. 
+  Clicking a category updates the visible service cards instantly using React State.
+- Testimonials: A carousel displaying user feedback to provide social proof.
+
+--------------------------------------------------------------------------------
+5.3 Event Discovery & Filtering Module
+--------------------------------------------------------------------------------
+This is the core functional module where users find events.
+
+- Search/Filter Logic:
+  - The `Events.jsx` page maintains a state of all events.
+  - A Search Bar filters the list based on event titles or locations.
+  - Category Filters (e.g., "Music", "Tech") allow users to narrow down the list.
+  - Advanced Filters: Budget ranges and Guest counts are handled via dropdowns.
+- Implementation: The filtering logic runs in real-time inside a `useEffect` hook. 
+  Whenever a filter state changes, the event list is re-calculated and rendered.
+- UI: Uses a Grid layout to display `EventCard` components. Each card shows the 
+  event image, title, date, location, and price.
+
+--------------------------------------------------------------------------------
+5.4 Booking & Transaction Module
+--------------------------------------------------------------------------------
+The Booking Module handles the reservation process.
+
+- Workflow:
+  1. User clicks "Book Now" on an event.
+  2. System checks if User is logged in. If not, redirects to Login.
+  3. User is taken to the `Booking.jsx` page.
+  4. User selects the number of tickets. The system calculates the Total Price dynamically.
+  5. User enters payment details (Simulated form).
+  6. On submission, the booking is saved to the Global State (and LocalStorage) and added 
+     to the user's history.
+  7. A Success Modal/Page is shown with a Downloadable Ticket option.
+
+--------------------------------------------------------------------------------
+5.5 Dashboard Module
+--------------------------------------------------------------------------------
+The Dashboard serves as the user's personal control center.
+
+- Features:
+  - Profile View: Displays user's name, email, and joined date.
+  - My Bookings: A list of all events the user has booked. It pulls data from the 
+    `AuthContext` where the user's booking history is stored.
+  - Status Indicators: Shows if a booking is "Confirmed", "Pending", "Completed", or "Cancelled".
+  - Event Cancellation: Users can cancel a booking directly from the dashboard. A confirmation alert 
+    informs the user that the refund process is handled offline ("Amount didn't return okay").
+  - Event Rescheduling: Users can modify the date of their booking. The system performs a simulated
+    calendar check to verify availability before confirming the new date.
+  - Quick Actions: Buttons to book new events or contact support.
+
+--------------------------------------------------------------------------------
+5.6 Contact & Support Module
+--------------------------------------------------------------------------------
+Allows users to communicate with the platform administrators.
+
+- Features:
+  - Inquiry Form: Captures details about specific event planning needs (Corporate vs Wedding).
+  - Validation: Real-time feedback on invalid emails or missing phone numbers.
+  - FAQ Section: An accordion-style list of common questions to reduce support ticket volume.
+  - Map Integration: An embedded Google Map showing the office location.
+
+
+================================================================================
+                                8. SCREENSHOTS
+================================================================================
+(Note: In a real report, past images here. Below are descriptions of what would be shown.)
+
+FIGURE 8.1: HOME PAGE
+[Screenshot of the Landing Page showing the Hero Banner, Navigation Bar, and "Discover Events" button]
+Description: The modern landing page with glassmorphism effects.
+
+FIGURE 8.2: EVENT LISTING & FILTERS
+[Screenshot of the Events Page showing the Search Bar, Category Dropdowns, and a Grid of Event Cards]
+Description: Users can filter events by category, budget, and location.
+
+FIGURE 8.3: BOOKING PAGE
+[Screenshot of the Booking Form showing Event Details, Ticket Counter, and Payment inputs]
+Description: The secure booking interface where users confirm their reservations.
+
+FIGURE 8.4: USER DASHBOARD
+[Screenshot of the Profile Page showing "My Bookings" list]
+Description: A personalized area for users to manage their event history.
+
+FIGURE 8.5: CONTACT PAGE
+[Screenshot of the Contact Form and Map]
+Description: The simplified way for users to get in touch with support.
+
+
+================================================================================
+                       10. APPENDIX: VIVA QUESTIONS & ANSWERS
+================================================================================
+
+Q1: What is React.js and why did you use it?
+A1: React.js is a JavaScript library for building user interfaces. We used it because 
+    of its component-based architecture, Virtual DOM for performance, and strong ecosystem.
+
+Q2: What is the purpose of `useEffect` in your code?
+A2: `useEffect` is a hook used to perform side effects in functional components, such 
+    as fetching data, setting up subscriptions, or manually changing the DOM (like 
+    initializing animations).
+
+Q3: How do you handle data being passed between components?
+A3: We use `props` for parent-to-child communication and React Context API (`AuthContext`) 
+    for global state management (like user login status) to avoid prop-drilling.
+
+Q4: How is the application made responsive?
+A4: We utilize Tailwind CSS's responsive utility classes (e.g., `md:flex`, `lg:grid-cols-3`) 
+    which apply styles based on the screen width breakpoints.
+
+Q5: What is LocalStorage used for in this project?
+A5: LocalStorage is used to persist user login sessions and booking history so that data 
+    is not lost when the user refreshes the browser.
+
+Q6: Explain the "Glassmorphism" effect used in the UI.
+A6: Glassmorphism is a UI trend that imitates the look of frosted glass. In Tailwind, 
+    we achieved this using `backdrop-filter: blur()`, semi-transparent backgrounds, 
+    and white borders.
+
+Q7: How does the search filter work?
+A7: The search filter uses the JavaScript `.filter()` array method inside the `Events` 
+    component. It compares the user's input string with the `title` or `location` 
+    properties of the event objects.
+
+Q8: What is Vite?
+A8: Vite is a build tool that provides a faster development experience than Create React App. 
+    It uses native ES modules in the browser for instant server start and Hot Module Replacement (HMR).
+
+Q9: What is the difference between `Link` and `<a>` tag?
+A9: The `<a>` tag reloads the entire page. The `Link` component from `react-router-dom` 
+    updates the URL and renders the new component without a page reload, enabling SPA behavior.
+
+Q10: Future enhancements?
+A10: Implementing a real backend (Node.js/Express), connecting a database (MongoDB), 
+     payment gateway (Stripe/Razorpay), and real-time notifications.
+
+
+================================================================================
+                                   CONCLUSION
+================================================================================
+
+The Event Horizon Management System successfully demonstrates the capability of modern 
+web technologies to solve real-world problems. By providing a unified, efficient, 
+and aesthetically pleasing platform, it enhances the experience for both event 
+organizers and attendees. The modular design ensures that the system is scalable 
+and ready for future feature additions. 
+
+The project meets all the initial objectives of creating a responsive, functional, 
+and interactive frontend application. It serves as a solid foundation for a 
+comprehensive commercial event management product.
+
+================================================================================
